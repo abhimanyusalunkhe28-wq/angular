@@ -1,0 +1,11 @@
+qcp-clinical-os/
+├── apps/
+│   ├── web/                 # Next.js 15 (App Router, Tailwind CSS, Vercel Edge)
+│   └── mobile/              # Expo SDK 52 (React Native for iOS & Android)
+├── packages/
+│   ├── ui/                  # Shared Obsidian & Gold theme tokens + Trident SVGs
+│   ├── kinematics/          # Pose vector math & goniometric angle calculators
+│   └── database/            # Supabase client, TypeScript schemas & SQL migrations
+└── supabase/
+    ├── migrations/          # PostgreSQL schema & Row-Level Security policies
+    └── functions/           # Edge Functions (Stripe/Razorpay webhooks, PDF signing)
