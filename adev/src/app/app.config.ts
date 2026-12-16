@@ -33,12 +33,14 @@ import {ExampleContentLoader} from './core/services/example-content-loader.servi
 import {routerProviders} from './routing/router_providers';
 import {TYPESCRIPT_VFS_WORKER_PROVIDER} from './editor/code-editor/workers/factory-provider';
 import {AdevUrlSerializer} from './core/services/routing/adev-url-serializer';
+import {SpeedInsightsService} from './core/services/speed-insights.service';
 
 export const appConfig: ApplicationConfig = {
   providers: [
     routerProviders,
     provideClientHydration(),
     provideEnvironmentInitializer(() => inject(AnalyticsService)),
+    provideEnvironmentInitializer(() => inject(SpeedInsightsService)),
     provideAlgoliaSearchClient(environment),
     {provide: ENVIRONMENT, useValue: environment},
     {provide: ErrorHandler, useClass: CustomErrorHandler},
